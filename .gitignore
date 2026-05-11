@@ -1,5 +1,9 @@
 node_modules/
-dist/
+
+# dist/ is intentionally committed: the marketplace installs this repo
+# verbatim (no build step), so the built bundle must be on disk for
+# `manifest.main` to resolve. Revisit if/when distribution moves to
+# GitHub Releases tarballs.
 
 .DS_Store
 *.log

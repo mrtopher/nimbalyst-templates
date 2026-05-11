@@ -299,7 +299,14 @@ Prioritized backlog of follow-up work, ordered by **value ÷ effort**. Effort is
    *Sketch:* Import: parse JSON, validate against `isTemplatesFile`, prompt user "Merge with existing or replace?", then either `upsertTemplate` each or `saveTemplates(imported)`. Export: read the file directly from `nimbalyst-local/templates.json`, use the clipboard helper from `@nimbalyst/extension-sdk` (`copyToClipboard`) to stash the JSON.
    *Effort:* **M**
 
-### Tier 3 — depends on real usage signals
+### Tier 3 — depends on Nimbalyst evolution or usage signals
+
+7b. **Switch to GitHub Releases tarball distribution** (distribution mechanic, not a feature).
+    *Why:* `dist/` is currently committed to git so marketplace-from-URL installs work without a build step. That's a workable hack but bloats history with binary diffs and re-derived artifacts. The cleaner long-term contract is to publish a release tarball per version that the marketplace fetches instead.
+    *Sketch:* Add a GitHub Actions workflow that, on tag push, runs `npm install && npm run build`, packages `manifest.json + dist/` into a tarball, and attaches it to a GitHub release. Add `dist/` back to `.gitignore`. The marketplace would consume the release tarball rather than cloning the repo. Depends on the marketplace supporting release-asset URLs as install sources.
+    *Effort:* **S** for the workflow once the marketplace supports it; the dependency is on the host side.
+
+
 
 8. **Sidebar panel as an alternative to the Settings panel** — the "Both" option we declined in v1.
    *Why:* Settings is hidden behind a chrome path; a sidebar panel would surface templates while writing. Only pursue if real users complain about the round-trip cost.
