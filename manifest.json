@@ -1,0 +1,30 @@
+{
+  "id": "com.developer.templates",
+  "name": "Templates",
+  "version": "0.1.0",
+  "description": "Save reusable text templates and insert them in documents via /template.",
+  "main": "dist/index.js",
+  "apiVersion": "1.0.0",
+  "permissions": {
+    "filesystem": true
+  },
+  "contributions": {
+    "slashCommands": [
+      {
+        "id": "templates.insert",
+        "title": "Template",
+        "description": "Insert a saved template",
+        "icon": "description",
+        "keywords": ["template", "snippet", "insert"],
+        "handler": "insertTemplate"
+      }
+    ],
+    "hostComponents": ["TemplatePickerMenuHost"],
+    "settingsPanel": {
+      "component": "TemplatesSettingsPanel",
+      "title": "Templates",
+      "icon": "description",
+      "order": 100
+    }
+  }
+}
