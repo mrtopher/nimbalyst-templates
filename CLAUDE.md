@@ -2,7 +2,7 @@
 
 This is a **Nimbalyst extension** project. Nimbalyst is an extensible, AI-native workspace and code editor. Extensions add custom editors, AI tools, panels, themes, and more.
 
-- **Extension ID**: `com.developer.templates`
+- **Extension ID**: `com.github.mrtopher.templates`
 - **Template**: `starter`
 - **File patterns**: `*.example`
 
@@ -41,7 +41,7 @@ Extensions are built with Vite and installed into the running Nimbalyst app usin
 
 **Typical iteration loop:**
 1. Edit source files
-2. Run `extension_reload` with `extensionId: "com.developer.templates"` and `path` set to this project root
+2. Run `extension_reload` with `extensionId: "com.github.mrtopher.templates"` and `path` set to this project root
 3. Test in Nimbalyst immediately
 
 **First-time setup:**
@@ -57,7 +57,7 @@ Extensions are built with Vite and installed into the running Nimbalyst app usin
 
 ### Debugging
 
-- Check extension load status: `extension_get_status` with `extensionId: "com.developer.templates"`
+- Check extension load status: `extension_get_status` with `extensionId: "com.github.mrtopher.templates"`
 - Main process logs: `mcp__nimbalyst-extension-dev__get_main_process_logs` (filter by component: "EXTENSION")
 - Renderer logs: `mcp__nimbalyst-extension-dev__get_renderer_debug_logs`
 - Verify the result visually: `mcp__nimbalyst-mcp__capture_editor_screenshot`
@@ -68,7 +68,7 @@ Run Playwright tests against the live running Nimbalyst instance using the `exte
 
 **Inline script (quick check):**
 ```
-extension_test_run({ script: "await expect(page.locator('[data-extension-id=\"com.developer.templates\"]')).toBeVisible();" })
+extension_test_run({ script: "await expect(page.locator('[data-extension-id=\"com.github.mrtopher.templates\"]')).toBeVisible();" })
 ```
 
 **Test file (persistent tests):**
@@ -78,7 +78,7 @@ extension_test_run({ testFile: "<project-root>/tests/basics.spec.ts" })
 
 **Open a file first:**
 ```
-extension_test_open_file({ filePath: "/path/to/sample.ext", waitForExtension: "com.developer.templates" })
+extension_test_open_file({ filePath: "/path/to/sample.ext", waitForExtension: "com.github.mrtopher.templates" })
 ```
 
 Tests use the full Playwright API -- locators, assertions, interactions, screenshots. See `tests/` for examples.
@@ -150,7 +150,7 @@ claude-plugin/
 
 ```json
 {
-  "name": "com-developer-templates",
+  "name": "com-github-mrtopher-templates",
   "version": "1.0.0",
   "description": "Claude Code plugin for Templates",
   "keywords": []

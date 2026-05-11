@@ -1,5 +1,5 @@
 {
-  "id": "com.developer.templates",
+  "id": "com.github.mrtopher.templates",
   "name": "Templates",
   "version": "0.1.0",
   "description": "Save reusable text templates and insert them in documents via /template.",

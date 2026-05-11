@@ -11,7 +11,7 @@ import { test, expect, extensionEditor } from '@nimbalyst/extension-sdk/testing'
 
 test.describe('Templates', () => {
   test('editor renders for the target file', async ({ page }) => {
-    const editor = extensionEditor(page, 'com.developer.templates');
+    const editor = extensionEditor(page, 'com.github.mrtopher.templates');
     await expect(editor).toBeVisible({ timeout: 5000 });
   });
 

@@ -49,9 +49,9 @@ Useful if you want to install without enabling Dev Tools, or to ship pre-built c
    ```
 2. Copy the project into Nimbalyst's user-extensions directory:
    ```bash
-   mkdir -p ~/Library/Application\ Support/@nimbalyst/electron/extensions/com.developer.templates
-   cp manifest.json ~/Library/Application\ Support/@nimbalyst/electron/extensions/com.developer.templates/
-   cp -r dist ~/Library/Application\ Support/@nimbalyst/electron/extensions/com.developer.templates/
+   mkdir -p ~/Library/Application\ Support/@nimbalyst/electron/extensions/com.github.mrtopher.templates
+   cp manifest.json ~/Library/Application\ Support/@nimbalyst/electron/extensions/com.github.mrtopher.templates/
+   cp -r dist ~/Library/Application\ Support/@nimbalyst/electron/extensions/com.github.mrtopher.templates/
    ```
 3. Fully quit Nimbalyst (Cmd-Q) and relaunch. The extension is discovered on startup.
 
@@ -163,7 +163,7 @@ Then iterate from inside Nimbalyst with the Extension Dev Tools MCP tools (requi
 
 | Action | MCP tool |
 | --- | --- |
-| Hot-reload after a code change | `mcp__nimbalyst-extension-dev__extension_reload` — id `com.developer.templates`, path = this directory |
+| Hot-reload after a code change | `mcp__nimbalyst-extension-dev__extension_reload` — id `com.github.mrtopher.templates`, path = this directory |
 | Check load status | `mcp__nimbalyst-extension-dev__extension_get_status` |
 | Main-process logs | `mcp__nimbalyst-extension-dev__get_main_process_logs` (component `EXTENSION`) |
 | Uninstall | `mcp__nimbalyst-extension-dev__extension_uninstall` |

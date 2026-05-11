@@ -23,7 +23,7 @@ planStatus:
 
 A Nimbalyst extension that lets users **create, save, and reuse text templates** and insert them into a document by typing a slash command. The classic Notion-style "snippet" workflow: type `/`, pick a saved template, the content appears at the cursor.
 
-This plan reuses the existing `com.developer.templates` starter scaffold in this repo.
+This plan reuses the existing `com.github.mrtopher.templates` starter scaffold in this repo. (Originally scaffolded as `com.developer.templates`; renamed before publish.)
 
 ## Goals
 

@@ -4,7 +4,7 @@ This is a Nimbalyst extension project. Read [CLAUDE.md](./CLAUDE.md) before maki
 
 ## What This Project Is
 
-- Extension ID: `com.developer.templates`
+- Extension ID: `com.github.mrtopher.templates`
 - Template: `starter`
 - Build output is declared by `manifest.json`
 - Source lives in `src/`
